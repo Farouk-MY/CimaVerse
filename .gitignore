@@ -1,0 +1,37 @@
+# Android Studio and Gradle
+*.iml
+.gradle
+build/
+.kotlin/
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+
+# Kotlin
+/build
+*.gradle.kts.swp
+*.kt.swp
+
+# Built variants
+/app/build/
+
+# Signing files
+*.jks
+*.keystore
+
+# Google Services
+# google-services.json
+
+# Logs
+*.log
+
+# Secrets (if any)
+secrets.properties
